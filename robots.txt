@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://seekout.co.jp/sitemap.xml
